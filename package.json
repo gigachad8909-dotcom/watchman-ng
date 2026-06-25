@@ -1,0 +1,22 @@
+{
+  "name": "watchman-ng",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "postinstall": "npm install --prefix backend && npm install --prefix frontend",
+    "dev": "concurrently --kill-others-on-fail --prefix-colors \"bgBlue.bold,bgCyan.bold\" --names \"API ,UI \" \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "start": "npm run dev",
+    "build": "npm run build --prefix backend && npm run build --prefix frontend",
+    "db:migrate": "npm run db:migrate --prefix backend",
+    "fix:geo": "npm run fix:geo-states --prefix backend",
+    "fix:dedup": "npm run fix:dedup --prefix backend",
+    "seed:acled": "npm run seed:acled --prefix backend",
+    "backfill": "npm run backfill --prefix backend",
+    "db:backup": "./db-tools.sh backup",
+    "db:restore": "./db-tools.sh restore",
+    "db:stats": "./db-tools.sh stats"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

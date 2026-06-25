@@ -1,0 +1,261 @@
+{
+  "Abia": {
+    "police": ["08079210003", "08079210004"],
+    "army": ["193"],
+    "nscdc": ["09029164164"],
+    "emergency": ["112", "199"],
+    "state_command": "Umuahia"
+  },
+  "Adamawa": {
+    "police": ["08089671313"],
+    "army": ["193"],
+    "nscdc": ["09029164164"],
+    "emergency": ["112", "199"],
+    "state_command": "Yola"
+  },
+  "Akwa Ibom": {
+    "police": ["08020913810", "08035111124"],
+    "army": ["193"],
+    "nscdc": ["09029164164"],
+    "emergency": ["112", "199"],
+    "state_command": "Uyo"
+  },
+  "Anambra": {
+    "police": ["08024922772"],
+    "army": ["193"],
+    "nscdc": ["09029164164"],
+    "emergency": ["112", "199"],
+    "state_command": "Awka"
+  },
+  "Bauchi": {
+    "police": ["08151849417", "08127162434"],
+    "army": ["193"],
+    "nscdc": ["09029164164"],
+    "emergency": ["112", "199"],
+    "state_command": "Bauchi"
+  },
+  "Bayelsa": {
+    "police": ["08037393023"],
+    "army": ["193"],
+    "nscdc": ["09029164164"],
+    "emergency": ["112", "199"],
+    "state_command": "Yenagoa"
+  },
+  "Benue": {
+    "police": ["08066006475", "08053039936"],
+    "army": ["193"],
+    "nscdc": ["09029164164"],
+    "emergency": ["112", "199"],
+    "state_command": "Makurdi"
+  },
+  "Borno": {
+    "police": ["08068075581", "08036071667"],
+    "army": ["193"],
+    "nscdc": ["09029164164"],
+    "emergency": ["112", "199"],
+    "state_command": "Maiduguri"
+  },
+  "Cross River": {
+    "police": ["08133568456", "08066006475"],
+    "army": ["193"],
+    "nscdc": ["09029164164"],
+    "emergency": ["112", "199"],
+    "state_command": "Calabar"
+  },
+  "Delta": {
+    "police": ["08033956030", "08063110369"],
+    "army": ["193"],
+    "nscdc": ["09029164164"],
+    "emergency": ["112", "199"],
+    "state_command": "Asaba"
+  },
+  "Ebonyi": {
+    "police": ["08032311823", "08089016528"],
+    "army": ["193"],
+    "nscdc": ["09029164164"],
+    "emergency": ["112", "199"],
+    "state_command": "Abakaliki"
+  },
+  "Edo": {
+    "police": ["08037646272"],
+    "army": ["193"],
+    "nscdc": ["09029164164"],
+    "emergency": ["112", "199"],
+    "state_command": "Benin City"
+  },
+  "Ekiti": {
+    "police": ["08034013500", "08062335577"],
+    "army": ["193"],
+    "nscdc": ["09029164164"],
+    "emergency": ["112", "199"],
+    "state_command": "Ado-Ekiti"
+  },
+  "Enugu": {
+    "police": ["08032003702", "08075390883"],
+    "army": ["193"],
+    "nscdc": ["09029164164"],
+    "emergency": ["112", "199"],
+    "state_command": "Enugu"
+  },
+  "FCT": {
+    "police": ["08061581938", "07057337653"],
+    "army": ["193"],
+    "nscdc": ["09029164164"],
+    "emergency": ["112", "199"],
+    "state_command": "Abuja"
+  },
+  "Gombe": {
+    "police": ["08150567762", "08151855014"],
+    "army": ["193"],
+    "nscdc": ["09029164164"],
+    "emergency": ["112", "199"],
+    "state_command": "Gombe"
+  },
+  "Imo": {
+    "police": ["08034770717", "08083794618"],
+    "army": ["193"],
+    "nscdc": ["09029164164"],
+    "emergency": ["112", "199"],
+    "state_command": "Owerri"
+  },
+  "Jigawa": {
+    "police": ["08075391105", "08098600644"],
+    "army": ["193"],
+    "nscdc": ["09029164164"],
+    "emergency": ["112", "199"],
+    "state_command": "Dutse"
+  },
+  "Kaduna": {
+    "police": ["08123821575", "08075391130"],
+    "army": ["193"],
+    "nscdc": ["09029164164"],
+    "emergency": ["112", "199"],
+    "state_command": "Kaduna"
+  },
+  "Kano": {
+    "police": ["08032419754", "08123821575"],
+    "army": ["193"],
+    "nscdc": ["09029164164"],
+    "emergency": ["112", "199"],
+    "state_command": "Kano"
+  },
+  "Katsina": {
+    "police": ["08075391157", "08032419754"],
+    "army": ["193"],
+    "nscdc": ["09029164164"],
+    "emergency": ["112", "199"],
+    "state_command": "Katsina"
+  },
+  "Kebbi": {
+    "police": ["08075391155", "08038797644"],
+    "army": ["193"],
+    "nscdc": ["09029164164"],
+    "emergency": ["112", "199"],
+    "state_command": "Birnin Kebbi"
+  },
+  "Kogi": {
+    "police": ["08075391156", "08127155132"],
+    "army": ["193"],
+    "nscdc": ["09029164164"],
+    "emergency": ["112", "199"],
+    "state_command": "Lokoja"
+  },
+  "Kwara": {
+    "police": ["08075391158", "08032308384"],
+    "army": ["193"],
+    "nscdc": ["09029164164"],
+    "emergency": ["112", "199"],
+    "state_command": "Ilorin"
+  },
+  "Lagos": {
+    "police": ["08127155132", "08039210326", "07042839362"],
+    "army": ["193"],
+    "nscdc": ["09029164164"],
+    "emergency": ["112", "199", "767"],
+    "state_command": "Ikeja"
+  },
+  "Nasarawa": {
+    "police": ["08123821575", "08036224303"],
+    "army": ["193"],
+    "nscdc": ["09029164164"],
+    "emergency": ["112", "199"],
+    "state_command": "Lafia"
+  },
+  "Niger": {
+    "police": ["08075391160", "08081777498"],
+    "army": ["193"],
+    "nscdc": ["09029164164"],
+    "emergency": ["112", "199"],
+    "state_command": "Minna"
+  },
+  "Ogun": {
+    "police": ["08081707606", "08032136765"],
+    "army": ["193"],
+    "nscdc": ["09029164164"],
+    "emergency": ["112", "199"],
+    "state_command": "Abeokuta"
+  },
+  "Ondo": {
+    "police": ["08039536115"],
+    "army": ["193"],
+    "nscdc": ["09029164164"],
+    "emergency": ["112", "199"],
+    "state_command": "Akure"
+  },
+  "Osun": {
+    "police": ["08075391163", "08039537995"],
+    "army": ["193"],
+    "nscdc": ["09029164164"],
+    "emergency": ["112", "199"],
+    "state_command": "Osogbo"
+  },
+  "Oyo": {
+    "police": ["08081768614", "08150777888"],
+    "army": ["193"],
+    "nscdc": ["09029164164"],
+    "emergency": ["112", "199"],
+    "state_command": "Ibadan"
+  },
+  "Plateau": {
+    "police": ["08075391164", "08126375938"],
+    "army": ["193"],
+    "nscdc": ["09029164164"],
+    "emergency": ["112", "199"],
+    "state_command": "Jos"
+  },
+  "Rivers": {
+    "police": ["08033099555", "08127155132"],
+    "army": ["193"],
+    "nscdc": ["09029164164"],
+    "emergency": ["112", "199"],
+    "state_command": "Port Harcourt"
+  },
+  "Sokoto": {
+    "police": ["08075391165", "08086288535"],
+    "army": ["193"],
+    "nscdc": ["09029164164"],
+    "emergency": ["112", "199"],
+    "state_command": "Sokoto"
+  },
+  "Taraba": {
+    "police": ["08075391168", "08066590682"],
+    "army": ["193"],
+    "nscdc": ["09029164164"],
+    "emergency": ["112", "199"],
+    "state_command": "Jalingo"
+  },
+  "Yobe": {
+    "police": ["08075391169", "08068090844"],
+    "army": ["193"],
+    "nscdc": ["09029164164"],
+    "emergency": ["112", "199"],
+    "state_command": "Damaturu"
+  },
+  "Zamfara": {
+    "police": ["08075391170", "08106580123"],
+    "army": ["193"],
+    "nscdc": ["09029164164"],
+    "emergency": ["112", "199"],
+    "state_command": "Gusau"
+  }
+}
